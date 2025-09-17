@@ -1,0 +1,98 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinosaur DinoPedia</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+
+  <script src="dinos.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">
+        <img src="images/logo.png" alt="DinoPedia Logo" class="logo">
+      </a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dinos.html">Dinosaurs</a>
+        <a href="code.html">Code</a>
+      </div>
+    </nav>
+  </header>
+  <div class="hero">
+    <div class="welcome">
+      <h1>Dinosaur DinoPedia</h1>
+      <p>Ready to meet the fiercest, weirdest, and most iconic creatures to ever stomp the Earth? From tiny raptor fluffballs to towering apex chompers, this is your one-stop dino drop for facts, photos, and fossil fun.</p>
+      <p>This website is a combination of a SQL database and front-end created through Html/CSS/JavaScript. Information about the dinosaurs may be incorrect. Please use caution when taking anything here as fact. The purpose of this site is to have fun and learn about some cool new dinosaurs. I've made sure to include links to each dinosaur's wikipedia page, so if you are interested be sure to check that out!</p>
+
+      <a href="dinos.html">
+        <button>DINOS</button>
+      </a>
+    </div>
+    <div class="hero-img-wrapper">
+      <img src="images/trex.jpg" alt="T-Rex Skeleton">
+    </div>
+    
+  </div>
+  
+
+  <div class="periods">
+    <h2>Looking period specific?</h2>
+    <div class="period-cards">
+      <div class="period-card">
+        <a href="dinos.html?period=triassic">
+          <img src="images/carnivore.jpg" alt="Triassic period">
+          <h3>Triassic</h3>
+          <p>The Triassic Period (252–201 million years ago) was when dinosaurs first appeared. Earth was hot and dry with vast deserts, but life was bouncing back after the biggest mass extinction ever.</p>
+        </a>
+      </div>
+      <div class="period-card">
+        <a href="dinos.html?period=jurassic">
+          <img src="images/allosaurus.jpg" alt="Jurassic period">
+          <h3>Jurassic</h3>
+          <p>The Jurassic Period (201–145 million years ago) was a warm, tropical age ruled by giants like Brachiosaurus and Stegosaurus. Massive conifer forests and shallow seas made it a dino paradise!</p>
+        </a>
+      </div>
+      <div class="period-card">
+        <a href="dinos.html?period=cretaceous">
+        <img src="images/triceratops.jpg" alt="Cretaceous period">
+        <h3>Cretaceous</h3>
+        <p>The Cretaceous Period (145–66 million years ago) was the final era of the dinosaurs, featuring lush forests and flowering plants. It ended with the famous asteroid impact that wiped out most dinos—except for their bird relatives!</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section class="contact-wrapper">
+  <div class="contact-text">
+    <h2>Contact Me!</h2>
+    <h3>Something doesn't look right?</h3>
+    <p>Please send me a message letting me know what I need to update!</p>
+  </div>
+  <div class="contact-form">
+    <form>
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  </section>
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+<footer>
+  <p>&copy; 2025 Dinosaur DinoPedia. All rights reserved.</p>
+</footer>
+</html>
